@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <div class="formContainer">
+
+        <!-- heading section -->
+        <header>
+            <h1>Student Registration Form</h1>
+        </header>
+
+        <!-- form section -->
+        <div class="forms">
+            <form action="post">
+                <!-- Name -->
+                <label for="fname">First Name : </label> <br>
+                <input type="text" placeholder="Enter your name " id="fname"> <br> <br>
+
+                <!-- Email -->
+                <label for="ename">Email : </label> <br>
+                <input type="text" placeholder="Enter your email " id="ename"> <br> <br>
+
+                <!-- Roll Number -->
+                <label for="rname">Roll Number : </label> <br>
+                <input type="text" placeholder="Enter roll number " id="rname"> <br> <br>
+                <!-- Gender-->
+                <label for="gname"> Gender : </label> <br>
+                <input type="radio" id="gname" name="Gender"> Male <br>
+                <input type="radio" id="gname" name="Gender"> Female <br><br>
+
+                <!-- Course -->
+                <label for="cname">Course : </label> <br>
+                <select name="course" id="cname">
+                    <option value="">--Select Course--</option>
+                    <option value="BTech">BTech</option>
+                    <option value="BSc">BSc</option>
+                    <option value="BCom">BCom</option>
+                </select> <br><br>
+
+                <!-- submit button -->
+                <input type="submit" value="Submit"> <br><br>
+
+                <div class="kaushik"><p>Kaushik</p></div>
+
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
